@@ -4,4 +4,4 @@ Guía de uso de la aplicación - Ambiente Local
 
 http://localhost/
 
-![](Docu/Captura de pantalla 2024-03-05 134009.png)
+ ![](https://github.com/ancasabu20841/ttghr/blob/master/Docu/Captura%20de%20pantalla%202024-03-05%20134009.png)
