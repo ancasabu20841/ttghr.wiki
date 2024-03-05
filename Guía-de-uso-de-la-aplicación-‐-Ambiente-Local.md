@@ -26,22 +26,39 @@ Al dar clic en ofertas muestra la lista de empleos, la opcion de crear, editar o
 
 ![](https://github.com/ancasabu20841/ttghr/blob/master/Docu/Captura%20de%20pantalla%202024-03-05%20140756.png)
 
+Al dar clic en el boton de Edit carga el contenido del empleo para ser editado.
+
 
 ![](https://github.com/ancasabu20841/ttghr/blob/master/Docu/Captura%20de%20pantalla%202024-03-05%20140805.png)
 
+En esta opción permite el ingreso de un nuevo empleo.
 
 
 
 ![](https://github.com/ancasabu20841/ttghr/blob/master/Docu/Captura%20de%20pantalla%202024-03-05%20140820.png)
 
+Al dar clic en candidatos nos muestra la pantalla con la lista de postulaciones de un empleado para las ofertas, la opcion de descargar la hoja de vida y visualizar las recomendaciones.
 
 ![](https://github.com/ancasabu20841/ttghr/blob/master/Docu/Captura%20de%20pantalla%202024-03-05%20140832.png)
 
+Al dar clic en Ver referencias cargara la información de las referencias del usuario las cuales provienen de la API ReqRes.
 
 ![](https://github.com/ancasabu20841/ttghr/blob/master/Docu/Captura%20de%20pantalla%202024-03-05%20140844.png)
+
+Y tambien podras descargar la hoja de vida.
+
 ![](https://github.com/ancasabu20841/ttghr/blob/master/Docu/Captura%20de%20pantalla%202024-03-05%20140856.png)
+
+En esta imagen es la opcion de registro de empleadores la cual se accede por medio de la opcion del menu principal de la pagiuna principal
+
 ![](https://github.com/ancasabu20841/ttghr/blob/master/Docu/Captura%20de%20pantalla%202024-03-05%20140918.png)
+
+En esta imagen se visualizan las opciones para el ususario candidato, el cual le permite ver empleos y aplicar a estos y a su vez ver el listado de los empleos a los cuales ha aplicado
+
+
 ![](https://github.com/ancasabu20841/ttghr/blob/master/Docu/Captura%20de%20pantalla%202024-03-05%20140929.png)
+
+
 ![](https://github.com/ancasabu20841/ttghr/blob/master/Docu/Captura%20de%20pantalla%202024-03-05%20141321.png)
 ![](https://github.com/ancasabu20841/ttghr/blob/master/Docu/Captura%20de%20pantalla%202024-03-05%20141349.png)
 ![](https://github.com/ancasabu20841/ttghr/blob/master/Docu/Captura%20de%20pantalla%202024-03-05%20141402.png)
