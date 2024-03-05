@@ -60,9 +60,10 @@ Esta es la imagen de la opcion de registro de candidatos la cual se accede por m
 
 En esta imagen se visualizan las opciones para el ususario candidato, el cual le permite ver empleos y aplicar a estos y a su vez ver el listado de los empleos a los cuales ha aplicado
 
-![](https://github.com/ancasabu20841/ttghr/blob/master/Docu/Captura%20de%20pantalla%202024-03-05%20141321.png)
 
 ![](https://github.com/ancasabu20841/ttghr/blob/master/Docu/Captura%20de%20pantalla%202024-03-05%20141349.png)
+
+
 ![](https://github.com/ancasabu20841/ttghr/blob/master/Docu/Captura%20de%20pantalla%202024-03-05%20141402.png)
 ![](https://github.com/ancasabu20841/ttghr/blob/master/Docu/Captura%20de%20pantalla%202024-03-05%20141414.png)
 ![](https://github.com/ancasabu20841/ttghr/blob/master/Docu/Captura%20de%20pantalla%202024-03-05%20141440.png)
