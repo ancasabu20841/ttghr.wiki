@@ -63,9 +63,11 @@ En esta imagen se visualizan las opciones para el ususario candidato, el cual le
 
 ![](https://github.com/ancasabu20841/ttghr/blob/master/Docu/Captura%20de%20pantalla%202024-03-05%20141349.png)
 
+En esta opcion puedes ver los empleos que se encuentran disponibles y al hacer clic en el boton aplicar automaticamente se registra la aplicación
 
 ![](https://github.com/ancasabu20841/ttghr/blob/master/Docu/Captura%20de%20pantalla%202024-03-05%20141402.png)
-![](https://github.com/ancasabu20841/ttghr/blob/master/Docu/Captura%20de%20pantalla%202024-03-05%20141414.png)
+
+Y para finalizar al dar clic en el menu de Mis aplicaciones podra visualizar el listado de las aplicaciones a las que se ha postulado
 ![](https://github.com/ancasabu20841/ttghr/blob/master/Docu/Captura%20de%20pantalla%202024-03-05%20141440.png)
  
 
