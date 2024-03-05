@@ -6,7 +6,8 @@
 # Tabla "applications":
 `Almacena solicitudes de empleo realizadas por los candidatos.`
 
- Campos:
+** Campos:**
+
 `id: Identificador único de la solicitud (clave primaria).`
 
 `candidate_id: Identificador del candidato que realizó la solicitud.`
@@ -17,7 +18,8 @@
 
 `updated_at: Fecha y hora de la última actualización de la solicitud.`
 
-Índices:
+**Índices:**
+
 `candidate_id: Relación con la tabla de candidatos.`
 
 `job_id: Relación con la tabla de trabajos.`
