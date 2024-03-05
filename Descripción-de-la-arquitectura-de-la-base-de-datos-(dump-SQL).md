@@ -3,10 +3,10 @@
 ![](https://github.com/ancasabu20841/ttghr/blob/master/schema.svg)
 
 
-# Tabla "applications":
+# Tabla "applications"
 `Almacena solicitudes de empleo realizadas por los candidatos.`
 
-** Campos:**
+**Campos:**
 
 `id: Identificador único de la solicitud (clave primaria).`
 
