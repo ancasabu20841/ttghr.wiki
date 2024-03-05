@@ -29,6 +29,7 @@
 `Almacena información sobre los candidatos.`
 
 **Campos:**
+
 `id: Identificador único del candidato (clave primaria).`
 
 `first_name: Nombre del candidato.`
@@ -50,8 +51,92 @@
 `updated_at: Fecha y hora de la última actualización del registro.`
 
 
-** Índices:**
+**Índices:**
+
 `email: Índice único para garantizar la unicidad del correo electrónico.`
 `user_id: Índice con la tabla de usuarios.`
 
+
+# Tabla "employers"
+
+Almacena información sobre los empleadores.
+
+**Campos:**
+
+id: Identificador único del empleador (clave primaria).
+
+company_name: Nombre de la empresa empleadora.
+
+address: Dirección de la empresa.
+
+email: Correo electrónico del empleador (debe ser único).
+
+password: Contraseña del empleador.
+
+phone: Número de teléfono del empleador.
+
+user_id: Identificador del usuario asociado al empleador.
+
+created_at: Fecha y hora de creación del registro.
+
+updated_at: Fecha y hora de la última actualización del registro.
+
+**Índices:**
+
+email: Índice único para garantizar la unicidad del correo electrónico.
+user_id: Índice con la tabla de usuarios
+
+
+# Tabla "jobs"
+
+Almacena información sobre los trabajos disponibles.
+
+**Campos:**
+
+id: Identificador único del trabajo (clave primaria).
+
+employer_id: Identificador del empleador que publicó el trabajo.
+
+title: Título del trabajo.
+
+description: Descripción del trabajo.
+
+available: Indica si el trabajo está disponible (1) o no (0).
+
+created_at: Fecha y hora de creación del registro.
+
+updated_at: Fecha y hora de la última actualización del registro.
+
+**Índices:**
+
+employer_id: Relación con la tabla de empleados.
+
+
+# Tabla "users"
+
+Almacena información sobre los usuarios del sistema.
+
+**Campos:**
+
+id: Identificador único del usuario (clave primaria).
+
+name: Nombre del usuario.
+
+email: Correo electrónico del usuario (debe ser único).
+
+user_type: Tipo de usuario.
+
+email_verified_at: Fecha y hora en la que se verificó el correo electrónico del usuario.
+
+password: Contraseña del usuario.
+
+remember_token: Token para recordar al usuario en sesiones posteriores.
+
+created_at: Fecha y hora de creación del registro.
+
+updated_at: Fecha y hora de la última actualización del registro.
+
+**Índices:**
+
+email: Índice único para garantizar la unicidad del correo electrónico.
 
