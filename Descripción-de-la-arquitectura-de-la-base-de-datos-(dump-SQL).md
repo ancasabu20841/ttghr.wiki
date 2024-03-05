@@ -1,0 +1,1 @@
+ Descripción de la arquitectura de la base de datos (dump SQL).
