@@ -73,11 +73,11 @@
 
  `password: Contraseña del empleador.`
 
-> `phone: Número de teléfono del empleador.`
+`phone: Número de teléfono del empleador.`
 
-> `user_id: Identificador del usuario asociado al empleador.`
+`user_id: Identificador del usuario asociado al empleador.`
 
-> `created_at: Fecha y hora de creación del registro.`
+ `created_at: Fecha y hora de creación del registro.`
 
 `updated_at: Fecha y hora de la última actualización del registro.`
 
