@@ -18,5 +18,6 @@
 
 ## Índices:
 `candidate_id: Relación con la tabla de candidatos.`
+
 `job_id: Relación con la tabla de trabajos.`
 
