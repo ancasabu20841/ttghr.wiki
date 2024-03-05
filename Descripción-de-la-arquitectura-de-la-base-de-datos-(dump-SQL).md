@@ -3,7 +3,7 @@
 ![](https://github.com/ancasabu20841/ttghr/blob/master/schema.svg)
 
 
-# Tabla "applications"
+# Tabla **applications**
 `Almacena solicitudes de empleo realizadas por los candidatos.`
 
 **Campos:**
@@ -25,7 +25,7 @@
 `job_id: Relación con la tabla de trabajos.`
 
 
-# Tabla "candidates"
+# Tabla **candidates**
 `Almacena información sobre los candidatos.`
 
 **Campos:**
@@ -58,7 +58,7 @@
 `user_id: Índice con la tabla de usuarios.`
 
 
-# Tabla "employers"
+# Tabla **employers**
 
 `Almacena información sobre los empleadores.`
 
@@ -88,7 +88,7 @@
 `user_id: Índice con la tabla de usuarios`
 
 
-# Tabla "jobs"
+# Tabla **jobs**
 
 `Almacena información sobre los trabajos disponibles.`
 
@@ -113,7 +113,7 @@
 `employer_id: Relación con la tabla de empleados.`
 
 
-# Tabla "users"
+# Tabla **users**
 
 `Almacena información sobre los usuarios del sistema.`
 
