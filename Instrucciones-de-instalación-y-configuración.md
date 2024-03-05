@@ -1,7 +1,7 @@
 #   Instrucciones de instalación y configuración.
  
 
-##  WSL Setup script for laravel dev env
+##  WSL Setup script para laravel ambiente desarrollo
 
  ### Como Instalar
 
