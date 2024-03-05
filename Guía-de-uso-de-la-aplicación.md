@@ -1,1 +1,0 @@
-Guía de uso de la aplicación
