@@ -63,15 +63,15 @@
 
 **Campos:**
 
-> `id: Identificador único del empleador (clave primaria).`
+`id: Identificador único del empleador (clave primaria).`
 
-> `company_name: Nombre de la empresa empleadora.`
+`company_name: Nombre de la empresa empleadora.`
 
-> `address: Dirección de la empresa.`
+ `address: Dirección de la empresa.`
 
-> `email: Correo electrónico del empleador (debe ser único).`
+ `email: Correo electrónico del empleador (debe ser único).`
 
-> `password: Contraseña del empleador.`
+ `password: Contraseña del empleador.`
 
 > `phone: Número de teléfono del empleador.`
 
@@ -79,7 +79,7 @@
 
 > `created_at: Fecha y hora de creación del registro.`
 
-> `updated_at: Fecha y hora de la última actualización del registro.`
+`updated_at: Fecha y hora de la última actualización del registro.`
 
 **Índices:**
 
